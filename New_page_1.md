@@ -1,0 +1,1 @@
+New page created to see how WIKI works in Github
